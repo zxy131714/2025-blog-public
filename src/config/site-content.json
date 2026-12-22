@@ -63,9 +63,13 @@
 		{
 			"id": "bamboo-ink",
 			"url": "/images/art/bamboo-ink.jpg"
+		},
+		{
+			"id": "506424fa929aff70",
+			"url": "/images/art/506424fa929aff70.webp"
 		}
 	],
-	"currentArtImageId": "2f203d00ed02da88",
+	"currentArtImageId": "506424fa929aff70",
 	"backgroundImages": [
 		{
 			"id": "",
