@@ -1,8 +1,8 @@
 {
 	"meta": {
-		"title": "Xiaozhang",
+		"title": "泆漠",
 		"description": "欲买桂花同载酒~",
-		"username": "KoBari"
+		"username": "泆漠"
 	},
 	"theme": {
 		"colorBrand": "#9ce4cd",
@@ -124,7 +124,7 @@
 		"api": "https://music.kobari.de5.net/api",
 		"playlists": [
 			{
-				"id": "10116198879",
+				"id": "3197517896",
 				"name": "我的喜欢",
 				"server": "netease"
 			},
@@ -137,16 +137,6 @@
 				"id": "7559655733",
 				"name": "王力宏",
 				"server": "tencent"
-			},
-			{
-				"id": "17966019560",
-				"name": "告五人",
-				"server": "netease"
-			},
-			{
-				"id": "18378675150",
-				"name": "邓紫棋",
-				"server": "netease"
 			},
 			{
 				"id": "17957136689",
@@ -162,42 +152,8 @@
 				"id": "17957661244",
 				"name": "孙燕姿",
 				"server": "netease"
-			},
-			{
-				"id": "17957179525",
-				"name": "LiSA",
-				"server": "netease"
-			},
-			{
-				"id": "17965996101",
-				"name": "陈奕迅",
-				"server": "netease"
-			},
-			{
-				"id": "17965997027",
-				"name": "薛之谦",
-				"server": "netease"
-			},
-			{
-				"id": "17966068374",
-				"name": "李荣浩",
-				"server": "netease"
-			},
-			{
-				"id": "17966003938",
-				"name": "毛不易",
-				"server": "netease"
-			},
-			{
-				"id": "18057106567",
-				"name": "汪苏泷",
-				"server": "netease"
-			},
-			{
-				"id": "18056988299",
-				"name": "许嵩",
-				"server": "netease"
 			}
 		]
-	}
+	},
+	"avatarVersion": 1797924806230
 }
